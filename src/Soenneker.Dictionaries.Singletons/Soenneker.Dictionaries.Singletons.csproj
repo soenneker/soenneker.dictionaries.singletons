@@ -45,6 +45,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Dictionaries.SingletonKeys" Version="11.0.230" />
+        <PackageReference Include="Soenneker.Dictionaries.SingletonKeys" Version="11.0.231" />
     </ItemGroup>
 </Project>
